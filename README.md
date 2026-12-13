@@ -17,6 +17,8 @@
 <p align="center">
   <a href="https://saurabh-jaju-3d.saurabhjaju2418.chatgpt.site/"><strong>Explore my 3D portfolio ↗</strong></a>
   &nbsp; · &nbsp;
+  <a href="https://muse.ai/s/saurabh-jaju-ef70xp2xidpxhm/YMLxpOZcHkz6q7ejZBx0lxsiiAZaUWvBNpnQ0K1xmP0"><strong>Portfolio ↗</strong></a>
+  &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/saurabhjaju">LinkedIn</a>
   &nbsp; · &nbsp;
   <a href="https://twitter.com/Saurabh_jaju">X / Twitter</a> &nbsp; · &nbsp; <a href="https://www.facebook.com/saurabh.jaju">Facebook</a> &nbsp; · &nbsp; <a href="https://www.instagram.com/jazz5886">Instagram</a> &nbsp; · &nbsp; <a href="https://www.threads.net/@jazz5886">Threads</a> &nbsp; · &nbsp; <a href="https://discord.gg/3QkRpDwS">Join Discord</a>
@@ -110,6 +112,7 @@ My work focuses on scalable backend platforms, aviation technology, API-led inte
 - [SpringBootRestApiWithAngular](https://github.com/saurabhjaju2418/SpringBootRestApiWithAngular) — Full-stack CRUD application using Spring Boot, Spring Data, and Angular
 - [eds-starter6-jpa](https://github.com/saurabhjaju2418/eds-starter6-jpa) — Java, Spring Boot, JPA/Hibernate, and Ext JS application
 - [Interactive 3D Portfolio](https://saurabh-jaju-3d.saurabhjaju2418.chatgpt.site/) — Cinematic portfolio covering enterprise engineering, aviation, cloud, DevSecOps, and AI
+- [Portfolio](https://muse.ai/s/saurabh-jaju-ef70xp2xidpxhm/YMLxpOZcHkz6q7ejZBx0lxsiiAZaUWvBNpnQ0K1xmP0) — Animated portfolio with experience, selected work, AI Lab, and résumé download
 
 ---
 
