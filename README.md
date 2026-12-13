@@ -24,6 +24,19 @@
   <a href="https://github.com/saurabhjaju2418?tab=repositories">Explore repositories</a>
 </p>
 
+
+<h3 align="center">⭐ Featured — LeetCode Java Solutions</h3>
+<p align="center">
+  <a href="https://github.com/saurabhjaju2418/leetcode-java-solutions"><img src="https://img.shields.io/badge/LeetCode-240%2B%20Java%20Solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="240+ LeetCode Java solutions" /></a>
+  <a href="https://github.com/saurabhjaju2418/leetcode-java-solutions/actions"><img src="https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg" alt="LeetCode solutions CI" /></a>
+  <img src="https://img.shields.io/badge/Blind%2075-Complete-2EA44F?style=for-the-badge" alt="Blind 75 complete" />
+  <img src="https://img.shields.io/badge/Java%2021-Maven%20%2B%20JUnit%205-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21, Maven and JUnit 5" />
+</p>
+<p align="center">
+  Original Java 21 solutions organised by pattern — every problem with an explanation, time/space complexity, and JUnit tests, growing in batches with CI green on every push.<br/>
+  <a href="https://github.com/saurabhjaju2418/leetcode-java-solutions"><strong>Explore leetcode-java-solutions ↗</strong></a>
+</p>
+
 <h3 align="center">Backend & Architecture</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Java-Enterprise%20Engineering-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Enterprise Engineering" />
@@ -82,15 +95,20 @@ My work focuses on scalable backend platforms, aviation technology, API-led inte
 - Distributed systems and microservice architecture
 - Secure and observable software platforms
 - Developer productivity and automated quality engineering
-- Agentic AI integration and repository intelligence
+- Agentic AI integration, MCP (Model Context Protocol) gateways, and repository intelligence
+- Data structures & algorithms — pattern-based problem solving in Java (see leetcode-java-solutions)
 - Automated vulnerability analysis and DevSecOps
 
 ### 📌 Selected Public Projects
 
+- ⭐ [leetcode-java-solutions](https://github.com/saurabhjaju2418/leetcode-java-solutions) — 240+ original Java 21 LeetCode solutions by pattern, Blind 75 complete, explanations + complexity + JUnit tests, CI on every batch
+- [ai-incident-response-platform](https://github.com/saurabhjaju2418/ai-incident-response-platform) — Event-driven incident triage with alerts, evidence summaries, and human-approved runbooks (Java)
+- [secure-document-intelligence](https://github.com/saurabhjaju2418/secure-document-intelligence) — Tenant-aware document intelligence with source-grounded answers and access controls (Java)
+- [resilient-order-fulfillment](https://github.com/saurabhjaju2418/resilient-order-fulfillment) — Distributed order workflow: outbox events, idempotency, retries, compensating transactions (Java)
+- [progressive-delivery-control-plane](https://github.com/saurabhjaju2418/progressive-delivery-control-plane) — Canary releases, health gates, automated rollback, audit-ready delivery workflows (Java)
+- [inventory-order-manager](https://github.com/saurabhjaju2418/inventory-order-manager) — Inventory and order operations with stock visibility and low-stock alerts (TypeScript)
 - [SpringBootRestApiWithAngular](https://github.com/saurabhjaju2418/SpringBootRestApiWithAngular) — Full-stack CRUD application using Spring Boot, Spring Data, and Angular
 - [eds-starter6-jpa](https://github.com/saurabhjaju2418/eds-starter6-jpa) — Java, Spring Boot, JPA/Hibernate, and Ext JS application
-- [angular-electron](https://github.com/saurabhjaju2418/angular-electron) — Desktop application foundation using Angular and Electron
-- [TestApp](https://github.com/saurabhjaju2418/TestApp) — Angular application with Firebase authentication and a JSON REST backend
 - [Interactive 3D Portfolio](https://saurabh-jaju-3d.saurabhjaju2418.chatgpt.site/) — Cinematic portfolio covering enterprise engineering, aviation, cloud, DevSecOps, and AI
 
 ---
