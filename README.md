@@ -105,7 +105,7 @@ My work focuses on scalable backend platforms, aviation technology, API-led inte
 
 - ⭐ [leetcode-java-solutions](https://github.com/saurabhjaju2418/leetcode-java-solutions) — 240+ original Java 21 LeetCode solutions by pattern, Blind 75 complete, explanations + complexity + JUnit tests, CI on every batch
 - [ai-incident-response-platform](https://github.com/saurabhjaju2418/ai-incident-response-platform) — Event-driven incident triage with alerts, evidence summaries, and human-approved runbooks (Java)
-- [secure-document-intelligence](https://github.com/saurabhjaju2418/secure-document-intelligence) — Tenant-aware document intelligence with source-grounded answers and access controls (Java)
+- 🔐 [secure-document-intelligence](https://github.com/saurabhjaju2418/secure-document-intelligence) — **VaultFind**, a local-first private document vault: documents never leave the device (AES-256-GCM encrypted, offline, categories + expiry reminders, upload/download originals), now in **20 languages** — English by default, switch to your mother tongue (Hindi, Marathi, Arabic, Urdu + 15 more, RTL supported) · [Live demo](https://secure-doc-intelligence-console.netlify.app)
 - [resilient-order-fulfillment](https://github.com/saurabhjaju2418/resilient-order-fulfillment) — Distributed order workflow: outbox events, idempotency, retries, compensating transactions (Java)
 - [progressive-delivery-control-plane](https://github.com/saurabhjaju2418/progressive-delivery-control-plane) — Canary releases, health gates, automated rollback, audit-ready delivery workflows (Java)
 - [inventory-order-manager](https://github.com/saurabhjaju2418/inventory-order-manager) — Inventory and order operations with stock visibility and low-stock alerts (TypeScript)
