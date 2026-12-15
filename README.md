@@ -29,7 +29,7 @@
 
 <h3 align="center">⭐ Featured — LeetCode Java Solutions</h3>
 <p align="center">
-  <a href="https://github.com/saurabhjaju2418/leetcode-java-solutions"><img src="https://img.shields.io/badge/LeetCode-240%2B%20Java%20Solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="240+ LeetCode Java solutions" /></a>
+  <a href="https://github.com/saurabhjaju2418/leetcode-java-solutions"><img src="https://img.shields.io/badge/LeetCode-330%20Solutions%20%E2%80%94%20All%20Accepted-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="330 LeetCode Java solutions, all Accepted" /></a>
   <a href="https://github.com/saurabhjaju2418/leetcode-java-solutions/actions"><img src="https://github.com/saurabhjaju2418/leetcode-java-solutions/actions/workflows/ci.yml/badge.svg" alt="LeetCode solutions CI" /></a>
   <img src="https://img.shields.io/badge/Blind%2075-Complete-2EA44F?style=for-the-badge" alt="Blind 75 complete" />
   <img src="https://img.shields.io/badge/Java%2021-Maven%20%2B%20JUnit%205-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 21, Maven and JUnit 5" />
@@ -103,7 +103,7 @@ My work focuses on scalable backend platforms, aviation technology, API-led inte
 
 ### 📌 Selected Public Projects
 
-- ⭐ [leetcode-java-solutions](https://github.com/saurabhjaju2418/leetcode-java-solutions) — 240+ original Java 21 LeetCode solutions by pattern, Blind 75 complete, explanations + complexity + JUnit tests, CI on every batch
+- ⭐ [leetcode-java-solutions](https://github.com/saurabhjaju2418/leetcode-java-solutions) — 330 original Java 21 LeetCode solutions by pattern — **all 330 uploaded to LeetCode and Accepted** (verified 15 Dec 2026), Blind 75 complete, explanations + complexity + JUnit tests, CI on every batch
 - [ai-incident-response-platform](https://github.com/saurabhjaju2418/ai-incident-response-platform) — Event-driven incident triage with alerts, evidence summaries, and human-approved runbooks (Java)
 - 🔐 [secure-document-intelligence](https://github.com/saurabhjaju2418/secure-document-intelligence) — **VaultFind**, a local-first private document vault: documents never leave the device (AES-256-GCM encrypted, offline, categories + **Expat Deadline Vault** (visa/Emirates ID/passport/Ejari 90/30/7-day alerts, family documents, renewal checklists), upload/download originals), now in **20 languages** — English by default, switch to your mother tongue (Hindi, Marathi, Arabic, Urdu + 15 more, RTL supported), with **platform-adaptive design** (Apple HIG on iOS, Material 3 on Android) · [Live demo](https://secure-doc-intelligence-console.netlify.app)
 - [resilient-order-fulfillment](https://github.com/saurabhjaju2418/resilient-order-fulfillment) — Distributed order workflow: outbox events, idempotency, retries, compensating transactions (Java)
