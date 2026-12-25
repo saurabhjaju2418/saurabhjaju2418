@@ -48,6 +48,46 @@
 | **VaultFind — Secure Document Intelligence** | **Live** · liquid glass · local-first | Private document vault — documents never leave the device; 20 languages, mother-tongue picker, Dark / System / Day themes | [Live app](https://vaultfind.pages.dev/) · [Repository](https://github.com/saurabhjaju2418/secure-document-intelligence) |
 | **Resilient Order Fulfillment** | **Building — Phase A+B pushed (`bf32bef`) · not live yet** | Idempotent `/api/v1` orders, transactional outbox, lifecycle/cancel rules, role checks, tests and a liquid-glass console | [Repository](https://github.com/saurabhjaju2418/resilient-order-fulfillment) |
 | **Progressive Delivery Control Plane** | **Building — Phase A+B pushed (`91ecfb1`) · not live yet** | `/api/v1` releases with policy thresholds, approval gate, pause/resume/approve/rollback, immutable history, tests and a liquid-glass release console | [Repository](https://github.com/saurabhjaju2418/progressive-delivery-control-plane) |
+| **Jazz UI Kit — Ready-Made Website Pieces** | **Live** · open source · 182 components | Liquid-glass design system — 160 icons, 44 themes, 22 languages, Copy HTML/React/CSS per component | [Live demo](https://jazz-ui-kit.pages.dev/) · [Repository](https://github.com/saurabhjaju2418/jazz-ui-kit) |
+| **Jazz Love Mosaic — Photo to Love Art** | **Live** · glass · local-first | Your photo redrawn as tiny colour slices of multilingual “I love you” letters, creation video + PNG download; photo never leaves the browser | [Live app](https://jazz-love-mosaic.pages.dev/) · [Repository](https://github.com/saurabhjaju2418/jazz-love-mosaic) |
+
+### In plain English — what each project does
+
+**Beacon — Incident Ops Console (Live)** · [Open live app](https://beacon-ctm.pages.dev/)
+- **Why it exists:** When an app breaks, the team needs one clear screen to see what happened and fix it fast — not ten chat threads.
+- **Who it is for:** Support and operations teams who keep apps running.
+- **How it works:** 1) A problem is reported or an alert comes in → 2) AI suggests the likely cause and fix; a human approves → 3) The team tracks it on one screen until it is resolved.
+- **Example:** “Payment page is down” → triaged, assigned and fixed from one console.
+
+**VaultFind — Secure Document Intelligence (Live)** · [Open live app](https://vaultfind.pages.dev/)
+- **Why it exists:** Important papers are scattered across phones and drawers, and expiry dates get missed. This keeps them in one private place.
+- **Who it is for:** Expats and families in the UAE and India with visas, IDs and tenancy papers.
+- **How it works:** 1) Add your passport, visa, Emirates ID or Ejari on your phone → 2) The app organises them and reminds you before anything expires → 3) Open or share the original anytime — documents never leave your device.
+- **Example:** A reminder 30 days before your Emirates ID expires, with the document one tap away.
+
+**Resilient Order Fulfillment (Building — Phase A+B, not live yet)** · [Repository](https://github.com/saurabhjaju2418/resilient-order-fulfillment)
+- **Why it exists:** Online orders can get duplicated or lost when a system fails mid-payment. This makes every order safe and traceable.
+- **Who it is for:** Shops and platforms that take orders online.
+- **How it works:** 1) A customer places an order once — duplicate clicks are blocked → 2) The order moves step by step and every step is recorded → 3) Cancel and refund rules are applied safely, with a full history.
+- **Example:** Double-clicking “Pay” still creates exactly one order.
+
+**Progressive Delivery Control Plane (Building — Phase A+B, not live yet)** · [Repository](https://github.com/saurabhjaju2418/progressive-delivery-control-plane)
+- **Why it exists:** A new app version can break things for everyone at once. This releases updates slowly and safely.
+- **Who it is for:** Teams that release software to real users.
+- **How it works:** 1) The update goes to a small percentage of users first → 2) Health is checked against set limits; a human approves the next step → 3) If errors rise, it pauses or rolls back instantly.
+- **Example:** 5% of users get the update; errors spike → it pauses, the other 95% never notice.
+
+**Jazz UI Kit — Ready-Made Website Pieces (Live)** · [Live demo](https://jazz-ui-kit.pages.dev/) · [Repository](https://github.com/saurabhjaju2418/jazz-ui-kit)
+- **Why it exists:** Every website rebuilds the same buttons, forms and cards. This is a ready-made box of them, free to copy.
+- **Who it is for:** Developers, designers and students building websites.
+- **How it works:** 1) Browse 182 ready components in the live demo → 2) Pick a theme and language you like → 3) Copy the HTML, React or CSS into your own project.
+- **Example:** Need a login form? Copy it, paste it, done in minutes.
+
+**Jazz Love Mosaic — Photo to Love Art (Live)** · [Open live app](https://jazz-love-mosaic.pages.dev/) · [Repository](https://github.com/saurabhjaju2418/jazz-love-mosaic)
+- **Why it exists:** Turns a favourite photo into a romantic piece of art you can gift or share.
+- **Who it is for:** Anyone who wants a personal gift or status video for someone special.
+- **How it works:** 1) Upload a photo — it stays in your browser, never uploaded → 2) The photo is redrawn in tiny slices filled with “I love you” in many languages, in the exact colours → 3) Add your own line and download the picture or the creation video.
+- **Example:** A couple photo becomes a mosaic poster plus a short creation video to send on WhatsApp.
 
 <p align="center"><sub>Live means a public demo you can open today. Building means code is in GitHub and deployment is not live yet — no live link until it is.</sub></p>
 
@@ -119,6 +159,8 @@ My work focuses on scalable backend platforms, aviation technology, API-led inte
 - 🔐 [secure-document-intelligence](https://github.com/saurabhjaju2418/secure-document-intelligence) — **VaultFind (live, liquid glass)**, a local-first private document vault: documents never leave the device (AES-256-GCM encrypted, offline, categories + **Expat Deadline Vault** (visa/Emirates ID/passport/Ejari 90/30/7-day alerts, family documents, renewal checklists), upload/download originals), now in **20 languages** — English by default, switch to your mother tongue (Hindi, Marathi, Arabic, Urdu + 15 more, RTL supported), with **platform-adaptive design** (Apple HIG on iOS, Material 3 on Android) · [Live demo](https://vaultfind.pages.dev)
 - [resilient-order-fulfillment](https://github.com/saurabhjaju2418/resilient-order-fulfillment) — **Building, Phase A+B pushed (`bf32bef`), not live yet**: idempotent `/api/v1` orders, transactional outbox, lifecycle/cancel rules, tests and a liquid-glass console (Java)
 - [progressive-delivery-control-plane](https://github.com/saurabhjaju2418/progressive-delivery-control-plane) — **Building, Phase A+B pushed (`91ecfb1`), not live yet**: `/api/v1` releases, policy thresholds, approval gate, pause/resume/approve/rollback, immutable history, tests and a liquid-glass release console (Java)
+- [jazz-ui-kit](https://github.com/saurabhjaju2418/jazz-ui-kit) — **Jazz UI Kit (live)**: 182 liquid-glass components, 160 icons, 44 themes, 22 languages, Copy HTML/React/CSS · [Live demo](https://jazz-ui-kit.pages.dev/)
+- [jazz-love-mosaic](https://github.com/saurabhjaju2418/jazz-love-mosaic) — **Jazz Love Mosaic (live, local-first)**: photo → tiny colour slices of multilingual “I love you” letters + creation video · [Live app](https://jazz-love-mosaic.pages.dev/)
 - [inventory-order-manager](https://github.com/saurabhjaju2418/inventory-order-manager) — Inventory and order operations with stock visibility and low-stock alerts (TypeScript)
 - [SpringBootRestApiWithAngular](https://github.com/saurabhjaju2418/SpringBootRestApiWithAngular) — Full-stack CRUD application using Spring Boot, Spring Data, and Angular
 - [eds-starter6-jpa](https://github.com/saurabhjaju2418/eds-starter6-jpa) — Java, Spring Boot, JPA/Hibernate, and Ext JS application
