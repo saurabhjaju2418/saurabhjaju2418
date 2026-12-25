@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://saurabh-jaju-3d.saurabhjaju2418.chatgpt.site/"><strong>Explore my 3D portfolio ↗</strong></a>
   &nbsp; · &nbsp;
-  <a href="https://muse.ai/s/saurabh-jaju-ef70xp2xidpxhm/YMLxpOZcHkz6q7ejZBx0lxsiiAZaUWvBNpnQ0K1xmP0"><strong>Portfolio ↗</strong></a>
+  <a href="https://saurabh-ai-portfolio.pages.dev/"><strong>Portfolio ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/saurabhjaju">LinkedIn</a>
   &nbsp; · &nbsp;
@@ -38,6 +38,18 @@
   Original Java 21 solutions organised by pattern — every problem with an explanation, time/space complexity, and JUnit tests, growing in batches with CI green on every push.<br/>
   <a href="https://github.com/saurabhjaju2418/leetcode-java-solutions"><strong>Explore leetcode-java-solutions ↗</strong></a>
 </p>
+
+
+<h3 align="center">🚀 Featured Projects — Honest Status</h3>
+
+| Project | Status | What it is | Links |
+|---|---|---|---|
+| **Beacon — Incident Ops Console** | **Live** · liquid glass · APIs versioned under `/api/v1` in the repo (`/api` kept as a backward-compatible alias) | AI-assisted incident triage with an MCP endpoint, observable state and human-approved actions | [Live app](https://beacon-ctm.pages.dev/) · [Repository](https://github.com/saurabhjaju2418/ai-incident-response-platform) |
+| **VaultFind — Secure Document Intelligence** | **Live** · liquid glass · local-first | Private document vault — documents never leave the device; 20 languages, mother-tongue picker, Dark / System / Day themes | [Live app](https://vaultfind.pages.dev/) · [Repository](https://github.com/saurabhjaju2418/secure-document-intelligence) |
+| **Resilient Order Fulfillment** | **Building — Phase A+B pushed (`bf32bef`) · not live yet** | Idempotent `/api/v1` orders, transactional outbox, lifecycle/cancel rules, role checks, tests and a liquid-glass console | [Repository](https://github.com/saurabhjaju2418/resilient-order-fulfillment) |
+| **Progressive Delivery Control Plane** | **Building — Phase A+B pushed (`91ecfb1`) · not live yet** | `/api/v1` releases with policy thresholds, approval gate, pause/resume/approve/rollback, immutable history, tests and a liquid-glass release console | [Repository](https://github.com/saurabhjaju2418/progressive-delivery-control-plane) |
+
+<p align="center"><sub>Live means a public demo you can open today. Building means code is in GitHub and deployment is not live yet — no live link until it is.</sub></p>
 
 <h3 align="center">Backend & Architecture</h3>
 <p align="center">
@@ -104,15 +116,15 @@ My work focuses on scalable backend platforms, aviation technology, API-led inte
 ### 📌 Selected Public Projects
 
 - ⭐ [leetcode-java-solutions](https://github.com/saurabhjaju2418/leetcode-java-solutions) — 330 original Java 21 LeetCode solutions by pattern — **all 330 uploaded to LeetCode and Accepted** (verified 15 Dec 2026), Blind 75 complete, explanations + complexity + JUnit tests, CI on every batch
-- [ai-incident-response-platform](https://github.com/saurabhjaju2418/ai-incident-response-platform) — Event-driven incident triage with alerts, evidence summaries, and human-approved runbooks (Java)
-- 🔐 [secure-document-intelligence](https://github.com/saurabhjaju2418/secure-document-intelligence) — **VaultFind**, a local-first private document vault: documents never leave the device (AES-256-GCM encrypted, offline, categories + **Expat Deadline Vault** (visa/Emirates ID/passport/Ejari 90/30/7-day alerts, family documents, renewal checklists), upload/download originals), now in **20 languages** — English by default, switch to your mother tongue (Hindi, Marathi, Arabic, Urdu + 15 more, RTL supported), with **platform-adaptive design** (Apple HIG on iOS, Material 3 on Android) · [Live demo](https://vaultfind.pages.dev)
-- [resilient-order-fulfillment](https://github.com/saurabhjaju2418/resilient-order-fulfillment) — Distributed order workflow: outbox events, idempotency, retries, compensating transactions (Java)
-- [progressive-delivery-control-plane](https://github.com/saurabhjaju2418/progressive-delivery-control-plane) — Canary releases, health gates, automated rollback, audit-ready delivery workflows (Java)
+- [ai-incident-response-platform](https://github.com/saurabhjaju2418/ai-incident-response-platform) — **Beacon (live, liquid glass)**: AI-assisted incident triage, MCP endpoint and human-approved actions; APIs versioned under `/api/v1` in the repo with `/api` as a backward-compatible alias · [Live app](https://beacon-ctm.pages.dev/)
+- 🔐 [secure-document-intelligence](https://github.com/saurabhjaju2418/secure-document-intelligence) — **VaultFind (live, liquid glass)**, a local-first private document vault: documents never leave the device (AES-256-GCM encrypted, offline, categories + **Expat Deadline Vault** (visa/Emirates ID/passport/Ejari 90/30/7-day alerts, family documents, renewal checklists), upload/download originals), now in **20 languages** — English by default, switch to your mother tongue (Hindi, Marathi, Arabic, Urdu + 15 more, RTL supported), with **platform-adaptive design** (Apple HIG on iOS, Material 3 on Android) · [Live demo](https://vaultfind.pages.dev)
+- [resilient-order-fulfillment](https://github.com/saurabhjaju2418/resilient-order-fulfillment) — **Building, Phase A+B pushed (`bf32bef`), not live yet**: idempotent `/api/v1` orders, transactional outbox, lifecycle/cancel rules, tests and a liquid-glass console (Java)
+- [progressive-delivery-control-plane](https://github.com/saurabhjaju2418/progressive-delivery-control-plane) — **Building, Phase A+B pushed (`91ecfb1`), not live yet**: `/api/v1` releases, policy thresholds, approval gate, pause/resume/approve/rollback, immutable history, tests and a liquid-glass release console (Java)
 - [inventory-order-manager](https://github.com/saurabhjaju2418/inventory-order-manager) — Inventory and order operations with stock visibility and low-stock alerts (TypeScript)
 - [SpringBootRestApiWithAngular](https://github.com/saurabhjaju2418/SpringBootRestApiWithAngular) — Full-stack CRUD application using Spring Boot, Spring Data, and Angular
 - [eds-starter6-jpa](https://github.com/saurabhjaju2418/eds-starter6-jpa) — Java, Spring Boot, JPA/Hibernate, and Ext JS application
 - [Interactive 3D Portfolio](https://saurabh-jaju-3d.saurabhjaju2418.chatgpt.site/) — Cinematic portfolio covering enterprise engineering, aviation, cloud, DevSecOps, and AI
-- [Portfolio](https://muse.ai/s/saurabh-jaju-ef70xp2xidpxhm/YMLxpOZcHkz6q7ejZBx0lxsiiAZaUWvBNpnQ0K1xmP0) — Animated portfolio with experience, selected work, AI Lab, and résumé download
+- [Portfolio](https://saurabh-ai-portfolio.pages.dev/) — Live animated portfolio with experience, selected work, AI Lab, and résumé download · [Repository](https://github.com/saurabhjaju2418/saurabh-ai-portfolio)
 
 ---
 
