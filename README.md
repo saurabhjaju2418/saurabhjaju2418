@@ -74,7 +74,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Observability-Production%20Reliability-00A98F?style=flat-square" alt="Observability and Production Reliability" />
   <img src="https://img.shields.io/badge/Quality_Gates-Automated%20Testing-4CAF50?style=flat-square" alt="Quality Gates and Automated Testing" />
-  <a href="https://github.com/saurabhjaju2418/weekly-linkedin-publisher/actions/workflows/weekly-linkedin.yml"><img src="https://github.com/saurabhjaju2418/weekly-linkedin-publisher/actions/workflows/weekly-linkedin.yml/badge.svg" alt="Weekly LinkedIn Publisher workflow" /></a>
 </p>
 
 <h3 align="center">Product Engineering & AI</h3>
@@ -124,7 +123,7 @@ My work focuses on scalable backend platforms, aviation technology, API-led inte
 - [SpringBootRestApiWithAngular](https://github.com/saurabhjaju2418/SpringBootRestApiWithAngular) — Full-stack CRUD application using Spring Boot, Spring Data, and Angular
 - [eds-starter6-jpa](https://github.com/saurabhjaju2418/eds-starter6-jpa) — Java, Spring Boot, JPA/Hibernate, and Ext JS application
 - [Interactive 3D Portfolio](https://saurabh-jaju-3d.saurabhjaju2418.chatgpt.site/) — Cinematic portfolio covering enterprise engineering, aviation, cloud, DevSecOps, and AI
-- [Portfolio](https://saurabh-ai-portfolio.pages.dev/) — Live animated portfolio with experience, selected work, AI Lab, and résumé download · [Repository](https://github.com/saurabhjaju2418/saurabh-ai-portfolio)
+- [Portfolio](https://saurabh-ai-portfolio.pages.dev/) — Live animated liquid-glass portfolio with experience, selected work and AI Lab · [Repository](https://github.com/saurabhjaju2418/saurabh-ai-portfolio)
 
 ---
 
